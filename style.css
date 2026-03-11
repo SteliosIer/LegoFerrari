@@ -1,0 +1,81 @@
+@font-face {
+    font-family: lego;
+    src: url(assets/LEGO.ttf);
+    font-weight: 900;
+}
+body{
+    background-color: rgb(246, 207, 159);
+}
+main{
+    background-color: antiquewhite;
+    justify-self: center;    
+    width: 60%;
+    height: 100%;
+    border-radius: 3%;
+}
+.header{
+    font-family: lego;
+    color: brown;
+    align-self: center;
+}
+.section{
+    padding: 1%;
+    display: flex;
+    flex-direction: column;
+}
+.paragraph, .list{
+    padding-right: 10%;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+.paragraph{
+    padding-left: 10%;
+}
+.list{
+    padding-left: 7%;
+}
+#faqList{
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+}
+details{
+    border-style: ridge;
+    border-color: rgb(229, 229, 217);
+    border-radius: 5%;
+
+}
+summary{
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+summary::marker {
+    content: ""; 
+}
+summary:hover{
+    color: rgb(212, 212, 1);
+    cursor: pointer;
+}
+#image{
+    padding-left: 17%;
+    width: 70%;
+}
+#imgCaption{
+    text-align: center;
+}  
+a:link{
+    text-decoration: none;
+    font-size: xx-large;
+} 
+#buyLink{
+    justify-self: center;
+    padding-bottom: 5%;
+}
+
+a:visited {
+  color: blue;
+}
+a:hover{
+    color: rgb(255, 0, 102);
+}
+
